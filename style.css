@@ -1,0 +1,367 @@
+
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: #14120B;
+}
+
+.header-info{
+    display: flex;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    align-items: center;
+    height: 50px;
+
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#logo{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+#logo-sym img{
+    height: 20px;
+    width: auto;
+}
+#logo-text img{
+    height: 25px;
+    width: auto;
+}
+
+.menu ul {
+    display: flex;
+    gap: 30px;
+}
+
+
+
+.menu li a{
+    text-decoration: none;
+    color: white;
+
+}
+
+.contact-list{
+    display: flex;
+    gap: 10px;
+
+}
+
+.btn1{
+    background-color: #14120B;
+    padding: 5px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.btn2{
+    border: 0.5px solid white;
+    border-radius: 999px;
+}
+
+.btn{
+    background-color: white;
+    color: black;
+}
+
+li.list{
+    position: relative;
+}
+
+ul.sub-list{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    background-color: #3b351e;
+    top: 35px;
+    left: -10px;
+    gap: 8px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 10px;
+    visibility: hidden;
+    
+}
+.list:hover .sub-list{
+    visibility: visible;
+}
+
+.sub-list li a{
+    display: inline-block;
+    width: 150px;
+    padding-left: 10px;
+
+}
+
+
+.download-option{
+    
+    
+    margin-top: 100px;
+    margin-left: 20px;
+}
+
+
+.download-option h3{
+    color: white;
+    font-size: 20px;
+    font-family: "Roboto", sans-serif;;
+}
+
+.down-btn{
+    margin-left: 20px;
+    padding: 10px;
+    border-radius: 1000px;
+}
+
+/* new producr */
+
+.product{
+    width: 100%;
+    text-align: center;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.product img{
+    width: 95%;
+    border-radius: 5px;
+}
+
+
+.company-logos{
+    max-width: 1100px;        
+    margin: 10px auto 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+    gap: 10px;                
+    flex-wrap: wrap;  
+
+}
+
+.card{
+    height: 100px;
+    width: 125px;
+    border-radius: 5px;
+    background: #1B1A14;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.card img{
+    background: transparent;
+}
+#card-1 img{
+    height: 45px;
+}
+#card-2 img{
+    height: 70px;
+}
+#card-3 img{
+    height: 25px;
+}
+#card-4 img{
+    height: 30px;
+}
+#card-5 img{
+    height: 20px;
+}
+#card-6 img{
+    height: 30px;
+}
+#card-7 img{
+    height: 30px;
+}
+#card-8 img{
+    height: 50px;
+}
+
+/* feature modifications */
+
+.features{
+    display: flex;
+    width: 95%;
+    background-color: #1c1a14;
+    margin: auto;
+    border-radius: 8px;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.feature-img{
+    width: 60%;
+}
+
+.feature-img img{
+    width: 100%;
+}
+
+.features-text{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+}
+
+.features-text h3{
+    margin-top: 50%;
+    margin-left: 5%;
+    font-size: 22px;
+    color: white;
+    margin-bottom: 5%;
+}
+
+.features-text h4{
+    margin-left: 5%;
+    font-size: 22px;
+    color: #A5A4A3;
+}
+
+.features-text h5{
+    margin-left:  5%;
+    margin-right: 50%;
+    margin-top: 30px;
+    font-size: 16px;
+    color: #F54E00;
+}
+
+.bottom{
+    margin-bottom: 150px;
+}
+
+
+/* review section having grid-card */
+
+.review{
+    display: flex;
+    flex-direction: column;
+    /* margin-top: 50px; */
+    text-align: center;
+    gap: 25px;
+    width: 75%;
+    margin: auto;
+
+}
+
+.review-heading h3{
+    color: white;
+}
+
+.review-card{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 250px);
+    gap: 5px;
+
+}
+
+
+.card-of-review > p{
+    color: rgb(188, 184, 184);
+    
+}
+
+.card-of-review{
+    background-color: #1c1a14;
+    /* display: flex; */
+    /* flex-direction: column; */
+    gap: 50px;
+    text-align: left;
+    padding: 15px;
+    border-radius: 2.5px;
+    height: 220px;
+
+}
+
+.review-person{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.review-person img{
+    width: 45px;
+}
+
+.person-info p{
+    color: rgb(174, 174, 174);
+}
+
+.person-info h5{
+    color: white;
+}
+
+.card-of-review{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+/* footer */
+
+.footer {
+  padding: 80px 20px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Inter, sans-serif;
+  color: #cfcfcf;
+}
+
+/* grid */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.col h4 {
+  font-size: 14px;
+  color: #9a9a9a;
+  margin-bottom: 12px;
+}
+
+.col a {
+  display: block;
+  color: #d6d6d6;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+
+/* bottom row */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: #9a9a9a;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding-top: 20px;
+}
+
+.controls {
+  display: flex;
+  gap: 16px;
+}
